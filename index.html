@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday ❤️</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+  color:white;
+  text-align:center;
+}
+
+.slide{
+  display:none;
+  height:100vh;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+}
+
+.active{
+  display:flex;
+}
+
+button{
+  padding:12px 20px;
+  border:none;
+  border-radius:20px;
+  background:white;
+  color:#ff4b6e;
+  font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="slide active">
+<h1>Happy Birthday Sayang 🎂</h1>
+<p>Hari ini kamu resmi 19 tahun.</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide">
+<h1>For You ❤️</h1>
+<p>
+Terima kasih sudah hadir dalam hidup aku.  
+Kamu bukan cuma orang yang aku sayang,  
+tapi juga tempat aku pulang ketika hari terasa berat.
+</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide">
+<h1>I Love You</h1>
+<p>
+Semoga di umur kamu yang baru ini  
+semua mimpi kamu perlahan tercapai.  
+Dan semoga aku masih selalu ada  
+di setiap cerita hidup kamu.
+</p>
+<button onclick="next()">Next</button>
+</div>
+
+<div class="slide">
+<h1>Once Again</h1>
+<p>Happy 19th Birthday ❤️</p>
+</div>
+
+<script>
+let slide=0
+let slides=document.querySelectorAll(".slide")
+
+function next(){
+slides[slide].classList.remove("active")
+slide++
+slides[slide].classList.add("active")
+}
+</script>
+
+</body>
+</html>
